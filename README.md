@@ -2,11 +2,6 @@
 
 Juego de preguntas estilo game show para la despedida. La pantalla grande (TV o laptop) muestra el juego y los celulares de la novia y de las damas sirven para responder.
 
-## Cómo publicarlo (GitHub Pages)
-
-1. Sube `index.html` a la raíz de un repositorio **público**.
-2. En el repositorio: **Settings → Pages → Deploy from a branch**, rama `main`, carpeta `/(root)`. Guarda.
-3. Espera 1–2 minutos y abre el link que aparece (`https://usuario.github.io/repositorio/`).
 
 ## Cómo jugar
 
